@@ -67,9 +67,15 @@ Opt = OptKey | {OptKey, OptValue}.
   * exit
     * nonfun_clause
       * merge local variables to scope variables
+      * global variables regenerate from full variables stack
+      * local variables from pop variables stack
+      * global renames regenerate by full renames stack
+      * local renames regenerate from pop renames stack
     * funcall_argument
       * merge local variables to scope variables
       * merge local renames to scope renames
+      * global variables regenerate from full variables stack
+      * local variables from pop variables stack
     * shadowed:true
       * no extra changes
     * global variables regenerate from full variables stack
