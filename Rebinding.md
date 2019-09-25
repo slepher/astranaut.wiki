@@ -1,4 +1,29 @@
-## Types
+# Usage
+
+```erlang
+-include_lib("erlando/include/rebinding.hrl").
+
+-rebinding_all(Opts).
+-rebinding_fun(FAs).
+-rebinding_fun({FAs, Opts}).
+
+FAs = FA | [FA...].
+FA = F | F/A.
+Opts = Opt | [Opt...] | #{OptKey => OptValue}.
+Opt = OptKey | {OptKey, OptValue}.
+#{OptKey => OptValue} = #{debug => true | false}.
+```
+
+*Rebinding Attributes*
+
+&emsp;&emsp; -rebinding_all -rebinding_fun defines rebinding scope.  
+&emsp;&emsp; -rebinding_all meaning rebinding scope is all function.  
+&emsp;&emsp; -rebinding_fun meaning rebinding scope is in functions mentioned.  
+&emsp;&emsp; rebinding options is avaliable in scope mentioned.  
+&emsp;&emsp; rebinding option debug means print code after rebinding rules applied.  
+&emsp;&emsp; if neither -rebinding_fun nor -rebinding_all is used, rebinding scope is all function and rebinding options is [].
+
+# Types
 
 * Rebinding Scope Groups
   * Case/If/Try-Catch/Receive
@@ -22,7 +47,7 @@
   * **New Syntax:** Left Pattern Variable with **_Oprator +_** Before - pinned_match_left
   * List/BitString Comprehension Generate Pattern Variable - comprehension_generate
 
-## Rebinding Strategy
+# Rebinding Strategy
 
 * Rebinding Scope Group
   * Entry
