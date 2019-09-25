@@ -1,5 +1,3 @@
-## Quote
-
 ### quick start
    
   with 
