@@ -77,11 +77,10 @@ Opt = OptKey | {OptKey, OptValue}.
       * global variables regenerate from full variables stack
       * local variables from pop variables stack
     * shadowed:true
-      * no extra changes
-    * global variables regenerate from full variables stack
-    * local variables from pop variables stack
-    * global renames regenerate by full renames stack
-    * local renames regenerate from pop renames stack
+      * global variables regenerate from full variables stack
+      * local variables from pop variables stack
+      * global renames regenerate by full renames stack
+      * local renames regenerate from pop renames stack
 * Rebinding Pattern Variable Group
   * entry
     * clear pattern variables
