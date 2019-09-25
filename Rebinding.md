@@ -26,15 +26,15 @@ Opt = OptKey | {OptKey, OptValue}.
 # Types
 
 * Rebinding Scope Groups
-  * Case/If/Try-Catch/Receive
-  * Function Call Arguments
+  * Case/If/Try-Catch/Receive 
+  * Function Call Arguments 
 * Rebinding Scopes
   * Function Clause - shadowed:true
   * Named Function - shadowed:true
   * List/BitString Comprehension - shadowed:true
   * List/BitString Comprehension Generate Pattern - shadowed:true
-  * Case/If/Try-Catch/Receive Clause - shadowed:false
-  * Function Call Argument - shadowed:false
+  * Case/If/Try-Catch/Receive Clause - nonfun_clause - shadowed:false
+  * Function Call Argument - funcall_argument - shadowed:false
 * Rebinding Pattern Variable Group
   * Function Patterns
   * Case/If/Try-Catch/Receive Clause Pattern
@@ -52,9 +52,12 @@ Opt = OptKey | {OptKey, OptValue}.
 * Rebinding Scope Group
   * Entry
     * push scope variables to scope stack
+    * push scope renames to scope stack
     * empty scope varialbes
+    * empty scope renames
   * Exit
     * merge scope group variables to local variables
+    * merge scope renames variables to local renames
 * Rebinding Scope
   * entry
     * push local variables to variables stack
@@ -62,8 +65,11 @@ Opt = OptKey | {OptKey, OptValue}.
     * emtpy local variables
     * empty local renames
   * exit
-    * shadowed:false
+    * nonfun_clause
       * merge local variables to scope variables
+    * funcall_argument
+      * merge local variables to scope variables
+      * merge local renames to scope renames
     * shadowed:true
       * no extra changes
     * global variables regenerate from full variables stack
