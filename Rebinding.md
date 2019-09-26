@@ -28,6 +28,13 @@ Opt = OptKey | {OptKey, OptValue}.
 * Rebinding Scope Groups
   * Case/If/Try-Catch/Receive 
   * Function Call Arguments 
+  * Tuple
+  * List
+  * Map
+  * Map Update
+  * Record
+  * Record Update
+  * Oprator
 * Rebinding Scopes
   * Function Clause - shadowed:true
   * Named Function - shadowed:true
@@ -35,6 +42,13 @@ Opt = OptKey | {OptKey, OptValue}.
   * List/BitString Comprehension Generate Pattern - shadowed:true
   * Case/If/Try-Catch/Receive Clause - nonfun_clause - shadowed:false
   * Function Call Argument - funcall_argument - shadowed:false
+  * Tuple Member - expression_member - shadowed:false
+  * List Member - expression_member - shadowed:false
+  * Map Member - expression_member - shadowed:false
+  * Map Update Member - expression_member - shadowed:false
+  * Record Member - expression_member - shadowed:false
+  * Record Update Member - expression_member - shadowed:false
+  * Oprator Member - expression_member - shadowed:false
 * Rebinding Pattern Variable Group
   * Function Patterns
   * Case/If/Try-Catch/Receive Clause Pattern
