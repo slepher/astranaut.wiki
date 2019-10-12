@@ -103,7 +103,7 @@ Opt = OptKey | {OptKey, OptValue}.
   * exit 
     * clear pattern variables
 * Rebinding Pattern Variable
-  * function_clause | match_left | comprehension_generate
+  * function_clause | match_left | comprehension_generate | match_clause (while clause_pinned is false).
     * exists in pattern variables
       * rename by global renames
     * not exists in pattern variables
@@ -117,5 +117,5 @@ Opt = OptKey | {OptKey, OptValue}.
         * variable local variables
         * insert variable name to local variables
         * insert variable name to global variables
-  * pinned_match_left | match_clause
+  * pinned_match_left | match_clause (while clause_pinned is true) | pinned_match_clause.
     * rename by global renames
