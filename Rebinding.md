@@ -27,6 +27,7 @@ Opt = OptKey | {OptKey, OptValue}.
 
 * Rebinding Scope Groups
   * Case/If/Try-Catch/Receive 
+* Extra Rebinding Scope Groups in strict mode
   * Function Call Arguments 
   * Tuple
   * List
@@ -41,6 +42,7 @@ Opt = OptKey | {OptKey, OptValue}.
   * List/BitString Comprehension - shadowed:true
   * List/BitString Comprehension Generate Pattern - shadowed:true
   * Case/If/Try-Catch/Receive Clause - nonfun_clause - shadowed:false
+* Extra Rebinding Scopes in strict mode
   * Function Call Argument - funcall_argument - shadowed:false
   * Tuple Member - expression_member - shadowed:false
   * List Member - expression_member - shadowed:false
